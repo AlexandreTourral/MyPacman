@@ -1,0 +1,120 @@
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  overflow: hidden;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+.app {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.app__canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.hud {
+  position: absolute;
+  top: 12px;
+  left: 16px;
+  right: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: #ffd60a;
+  pointer-events: none;
+  text-shadow: 0 0 4px rgba(0, 0, 0, 0.8);
+}
+
+.hud__row {
+  display: flex;
+  gap: 32px;
+}
+
+.hud__row > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.hud__label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  opacity: 0.8;
+}
+
+.hud__score {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.hud__level {
+  font-size: 13px;
+  letter-spacing: 2px;
+  opacity: 0.8;
+}
+
+.hud__lives {
+  font-size: 16px;
+  letter-spacing: 4px;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.overlay__stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.overlay__banner {
+  color: #ffd60a;
+  font-size: 32px;
+  letter-spacing: 4px;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.9);
+}
+
+.overlay__banner--ready {
+  color: #fdd835;
+  animation: pulse 1s ease-in-out infinite;
+}
+
+.overlay__hint {
+  color: #ffffff;
+  font-size: 14px;
+  letter-spacing: 2px;
+  opacity: 0.85;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
